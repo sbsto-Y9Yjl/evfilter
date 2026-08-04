@@ -1,0 +1,14 @@
+{
+  "name": "evfilter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Cole Mercer",
+  "bin": {
+    "evfilter": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
