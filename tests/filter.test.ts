@@ -16,6 +16,12 @@ test("keeps one window when the span covers the range", () => {
   assert.deepEqual(buildWindows(range, 500), [{ fromBlock: 100, toBlock: 250 }]);
 });
 
+test("handles a single block range", () => {
+  assert.deepEqual(buildWindows({ fromBlock: 7, toBlock: 7 }, 1000), [
+    { fromBlock: 7, toBlock: 7 },
+  ]);
+});
+
 test("rejects a zero span", () => {
   assert.throws(() => buildWindows(range, 0), RangeError);
 });
